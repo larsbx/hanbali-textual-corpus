@@ -1,0 +1,13 @@
+name: Structural controls
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python 3 standard-library controls
+        run: python3 -m unittest discover -s tests -v
