@@ -79,3 +79,18 @@ index. Actual permitted witness acquisition and byte verification, passage
 selection and explicit numeric binding remain subsequent automated steps.
 Historical/source and product authentication remain with the single
 [Alpha gate](https://github.com/larsbx/hanbali-formalization/issues/2).
+
+## Coordinator worker handoff
+
+The [worker reports](../evidence/worker-reports.json) are explicitly **partial**
+acquisition and metadata-extraction artifacts. [Acquisition evidence](../evidence/worker-acquire.json)
+records the actual connector retrieval and independent Git blob/byte checks.
+The [handoff replay](../evidence/worker-handoff-replay.json) records execution
+against exact coordinator revision `3fd68437ab4e3c06fb099c4644f90592c5c0ede4`,
+including matching plan and packet digests: the corpus model job becomes ready
+for provisional work; no release is authorized. The worker revision descriptor
+points to the code-and-index evidence commit, not the later record-only handoff
+commit. These reports do not claim the coordinator's independent hosted acquisition
+worker ran. If a successor uses a different acquisition receipt, the extraction
+receipt must be replayed/reconciled against that exact prerequisite instead of
+silently combining alternatives.

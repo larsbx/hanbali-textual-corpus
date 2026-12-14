@@ -1,0 +1,13 @@
+{
+  "coordinatorRevision": "3fd68437ab4e3c06fb099c4644f90592c5c0ede4",
+  "planDigest": "c769097c5ead45dbd53b8c2523467253afcf1a2bedb63b026410afc64e6747bf",
+  "packetDigest": "4b169669bdf9dae8452e75460afcb015c68699d225a08ce20e726ef2fe9817e0",
+  "state": "automation-in-progress",
+  "reportedCandidateJobs": [
+    "hanbali-textual-corpus:acquire",
+    "hanbali-textual-corpus:extract"
+  ],
+  "modelQueueEntryReady": true,
+  "releaseAuthorized": false,
+  "meaning": "local plan/report consistency and artifact byte checks only; no hosted replay or authorization"
+}

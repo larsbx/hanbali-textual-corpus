@@ -1,0 +1,21 @@
+{
+  "jobId": "hanbali-textual-corpus:acquire",
+  "planDigest": "c769097c5ead45dbd53b8c2523467253afcf1a2bedb63b026410afc64e6747bf",
+  "coordinatorRevision": "3fd68437ab4e3c06fb099c4644f90592c5c0ede4",
+  "workerRevisionDescriptor": "1a89996b89e1bbc7bdb4f81d1aaf5205fa3909c0",
+  "upstreamRevision": "6df5be0b5d12bd36a0696a9052fc90b9b08e28e9",
+  "inputIdentity": {
+    "registry": {
+      "gitBlob": "3fbc26479d52d7c7b3663fbd0e03e0db1201c767",
+      "sha256": "456fa288de936243c79d9b50201b2e7313d37672cacbe7d64ed01268fdae1a60"
+    },
+    "lock": {
+      "gitBlob": "c0d8b4bc66303d2523c00e46df217284683023a7",
+      "sha256": "9ca16fd44e3b87c50695b49b3a0e18f76449254142187e2ac4bda4d78c5b6801"
+    }
+  },
+  "method": "fetch exact-revision Git blob contents via GitHub; independently recompute raw Git blob identities and SHA-256 locally",
+  "actualCheckout": false,
+  "historicalWitnessBytesFetched": false,
+  "scope": "only canonical registry and lock metadata"
+}

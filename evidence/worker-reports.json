@@ -1,0 +1,32 @@
+{
+  "planDigest": "c769097c5ead45dbd53b8c2523467253afcf1a2bedb63b026410afc64e6747bf",
+  "jobs": [
+    {
+      "jobId": "hanbali-textual-corpus:acquire",
+      "result": "partial",
+      "revision": "1a89996b89e1bbc7bdb4f81d1aaf5205fa3909c0",
+      "artifact": "evidence/worker-acquire.json",
+      "sha256": "3d51e8222157a891b705dfe9cbf9de95a97d8e4fa1ca3b093dff4c23b027c767",
+      "dependencyReceipts": {},
+      "limitations": [
+        "Exact canonical registry/lock bytes only; hosted Git checkout not yet replayed.",
+        "No raw historical witness bytes, rights clearance or historical authentication."
+      ]
+    },
+    {
+      "jobId": "hanbali-textual-corpus:extract",
+      "result": "partial",
+      "revision": "1a89996b89e1bbc7bdb4f81d1aaf5205fa3909c0",
+      "artifact": "evidence/canonical-index-summary.json",
+      "sha256": "2f600613692620b15af9e3d96a0fc3b04799aa0f54745b2be0cf43f2dbbd41c4",
+      "dependencyReceipts": {
+        "hanbali-textual-corpus:acquire": "99ef40753bfd1e11f741d9396781ff3952392d1c6ee1d70b7869ff054e048af3"
+      },
+      "limitations": [
+        "Metadata identity and edition descriptors only; no underlying passage, translation or doctrine extraction.",
+        "Six work/witness links lack edition descriptors; one witness has two retained work memberships.",
+        "No actual numeric source binding; no real passage SourceRef projected."
+      ]
+    }
+  ]
+}
