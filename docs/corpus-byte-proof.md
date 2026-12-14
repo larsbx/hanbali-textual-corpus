@@ -162,3 +162,13 @@ integration jobs are provisionally runnable. Hosted CI remains an independent
 acceptance gate, not superseded by the partial artifacts. Kernel coverage and
 source authority remain open; no source attestation, actual judgment or
 release authorization.
+
+
+## Prospective-base refresh
+
+Canonical registry PR #2 merged to `main` at
+`d26a64daf2a7ce7efc4e078c79bbb78cb337f8b6` after this branch's original
+hosted proof runs (`49205891233` and `49205891370`). This evidence-only
+note triggers a fresh pull-request prospective-merge replay against that exact
+current base. It changes no source bytes, receipt, model, theorem, admission,
+authority, or release claim.
