@@ -148,3 +148,17 @@ This used a local Lake path substitution to independently checked source
 blobs, not the remote dependency checkout. The queued hosted workflow in
 kernel PR #1 is still the remote acceptance gate; this evidence does not
 modify that PR or imply that actual coverage/authority has been established.
+
+## Coordinated worker handoff
+
+The [partial worker reports](../evidence/corpus-kernel-worker-reports.json)
+record five kernel tasks (seed acquisition, interface extraction, conditional
+model, local proof and local replay) and two corpus tasks (native proof and
+local replay). The [combined receipt](../evidence/corpus-kernel-worker-handoff.json)
+replays 21 partial artifacts from the exact coordinator plan and five report
+bundles, verifying artifact and predecessor digests without changing the
+earlier corpus/ontology/inference/join receipts. Corpus, kernel and inference
+integration jobs are provisionally runnable. Hosted CI remains an independent
+acceptance gate, not superseded by the partial artifacts. Kernel coverage and
+source authority remain open; no source attestation, actual judgment or
+release authorization.

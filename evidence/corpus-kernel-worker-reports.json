@@ -1,0 +1,99 @@
+{
+  "planDigest": "c769097c5ead45dbd53b8c2523467253afcf1a2bedb63b026410afc64e6747bf",
+  "jobs": [
+    {
+      "jobId": "hanbali-formal-kernel:acquire",
+      "result": "partial",
+      "revision": "884cd7276b90964f984f0eac199542c90ca1f770",
+      "artifact": "evidence/kernel-worker-acquire.json",
+      "sha256": "6105220612852d452811dba7a6777778ba89b798f44f421861fa4224acbee7be",
+      "dependencyReceipts": {},
+      "limitations": [
+        "Exact kernel and selected 13-module source closure Git objects verified; omission semantics is reference-only.",
+        "Host dependency Git checkout pending."
+      ]
+    },
+    {
+      "jobId": "hanbali-formal-kernel:extract",
+      "result": "partial",
+      "revision": "884cd7276b90964f984f0eac199542c90ca1f770",
+      "artifact": "evidence/kernel-worker-extract.json",
+      "sha256": "02888e620c1543d823599cb4463fce1118740df0385e46ee4cfc1283c1d668ae",
+      "dependencyReceipts": {
+        "hanbali-formal-kernel:acquire": "df219f4c2d9a58b871d5b3631fe7ee6789e47a02f442afc935724042f7b29941"
+      },
+      "limitations": [
+        "Interface acquisition only; no authenticated textual interpretation, full catalogue or actual authority."
+      ]
+    },
+    {
+      "jobId": "hanbali-formal-kernel:model",
+      "result": "partial",
+      "revision": "884cd7276b90964f984f0eac199542c90ca1f770",
+      "artifact": "evidence/kernel-worker-model.json",
+      "sha256": "c6f1aec58c046d71ac661a0d85fd32a1b8fce894f03709d8c1477a8f4ab9e47f",
+      "dependencyReceipts": {
+        "hanbali-formal-kernel:extract": "c2c934e8ff0f08374250c3bd86bc138cbe79070b090570590e34c44117fac735"
+      },
+      "limitations": [
+        "Existing seed conditional model, not a new completed finite coverage certificate or registry admission."
+      ]
+    },
+    {
+      "jobId": "hanbali-formal-kernel:prove",
+      "result": "partial",
+      "revision": "884cd7276b90964f984f0eac199542c90ca1f770",
+      "artifact": "evidence/shared-kernel-cold-replay.json",
+      "sha256": "ac8581d19851bd2a9f91d9f4e6be92830ca7938f604944fab9e917587f909f7a",
+      "dependencyReceipts": {
+        "hanbali-formal-kernel:model": "9a0fdfd352f3531dad94917c98b0cb4d483a5c13ee659e411d4b8ec1c04d681b"
+      },
+      "limitations": [
+        "Fresh local path-substituted cold kernel build, 14 named theorem endpoints and 16 synthetic examples checked; unrelated omitted modules outside selected closure.",
+        "External coverage and evidence assumptions remain unproved."
+      ]
+    },
+    {
+      "jobId": "hanbali-formal-kernel:replay",
+      "result": "partial",
+      "revision": "884cd7276b90964f984f0eac199542c90ca1f770",
+      "artifact": "evidence/shared-kernel-strict-replay.log",
+      "sha256": "bade06e1bf25273c74108284b4f03cffd742e6ad398ab0a431de2500ee78db33",
+      "dependencyReceipts": {
+        "hanbali-formal-kernel:prove": "c888857f040f6e011dc6ac656670619f17edaa4b88880c00eced3d5675e68b66"
+      },
+      "limitations": [
+        "Actual strict kernel endpoint replay and original receipt audit passed. Initial disk-full build failure recovered on clean private temp storage.",
+        "Hosted Git checkout gate still separate."
+      ]
+    },
+    {
+      "jobId": "hanbali-textual-corpus:prove",
+      "result": "partial",
+      "revision": "cc0373f4059c25aa412bb0f0d08369dce8def1cd",
+      "artifact": "evidence/corpus-byte-native-proof.json",
+      "sha256": "6cbffbc7503fb59b0b96a376e6dddb1008c9b68306749ab0a88cfc93ebe5af19",
+      "dependencyReceipts": {
+        "hanbali-textual-corpus:model": "88da0ff84802206c957e88b1fa74013afcb969b6af3086c751e13f34ce489e63"
+      },
+      "limitations": [
+        "Real exact locked bytes, 207 canonical record digests/intervals, eight native conditional structural projection theorems.",
+        "Independent numeric source-ID authority missing; no actual SourceRefs, historical authentication or judgment."
+      ]
+    },
+    {
+      "jobId": "hanbali-textual-corpus:replay",
+      "result": "partial",
+      "revision": "cc0373f4059c25aa412bb0f0d08369dce8def1cd",
+      "artifact": "evidence/corpus-byte-native-replay.log",
+      "sha256": "9402ea18072ef468f73276ab302f914bb3d113d13919dc980ffd5f961de24cb0",
+      "dependencyReceipts": {
+        "hanbali-textual-corpus:prove": "b09bd41152c9610cd94bf74b7857652f107c1cd7f929cdf9d7df39caa8e976c8"
+      },
+      "limitations": [
+        "414 actual-data checks and 15 synthetic controls replayed against the freshly locally built kernel; 14 Python tests.",
+        "Hosted exact Git/primary-witness acquisition replay pending; other witnesses and semantic review open."
+      ]
+    }
+  ]
+}
