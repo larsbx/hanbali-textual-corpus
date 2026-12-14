@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "revisionDescriptor": "6df5be0b5d12bd36a0696a9052fc90b9b08e28e9",
+  "inputIdentity": {
+    "registry": {
+      "gitBlob": "3fbc26479d52d7c7b3663fbd0e03e0db1201c767",
+      "sha256": "456fa288de936243c79d9b50201b2e7313d37672cacbe7d64ed01268fdae1a60"
+    },
+    "lock": {
+      "gitBlob": "c0d8b4bc66303d2523c00e46df217284683023a7",
+      "sha256": "9ca16fd44e3b87c50695b49b3a0e18f76449254142187e2ac4bda4d78c5b6801"
+    }
+  },
+  "counts": {
+    "works": 138,
+    "workWitnessLinks": 147,
+    "lockedWitnesses": 146,
+    "sharedWitnesses": 1,
+    "missingEditionDescriptors": 6
+  },
+  "sharedWitnessLinks": {
+    "openiti-majmufatawa-shamela7289": [
+      "ibn_taymiyya.majmu_fatawa",
+      "ibn_taymiyya.risala_maana_al_qiyas"
+    ]
+  },
+  "scope": "registry-lock-metadata-only; no raw witness bytes, numeric binding or historical attestation",
+  "indexSha256": "b4e5cf72027c7c0f8056d080913d1f5ec179dbf6e8531036e0e7d8e21c62cbc5",
+  "missingEditionLinks": [
+    {
+      "workId": "ibn_uthaymin.qawaid_muthla",
+      "witnessId": "shamela-8874"
+    },
+    {
+      "workId": "ibn_uthaymin.sharh_mumti",
+      "witnessId": "shamela-10649"
+    },
+    {
+      "workId": "ibn_uthaymin.taqrib_tadmuriyya",
+      "witnessId": "shamela-11100"
+    },
+    {
+      "workId": "sadi.risala_latifa",
+      "witnessId": "shamela-9527"
+    },
+    {
+      "workId": "sadi.tariq_wusul",
+      "witnessId": "archive-tariq-tess"
+    },
+    {
+      "workId": "shinqiti.adab_bahth",
+      "witnessId": "shamela-266"
+    }
+  ],
+  "historicalAuthenticationPerformed": false,
+  "actualWitnessBytesFetched": false
+}

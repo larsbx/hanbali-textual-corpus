@@ -1,13 +1,35 @@
 name: Structural controls
 on:
   push:
+    branches: [main]
   pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
   preflight:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Python 3 standard-library controls
         run: python3 -m unittest discover -s tests -v
+      - name: Checkout exact canonical source registry
+        uses: actions/checkout@v4
+        with:
+          repository: larsbx/usul-al-fiqh-deontic-circuits
+          ref: 6df5be0b5d12bd36a0696a9052fc90b9b08e28e9
+          path: build/upstream
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Replay pinned canonical metadata index
+        run: |
+          set -euo pipefail
+          test "$(git -C build/upstream rev-parse HEAD)" = 6df5be0b5d12bd36a0696a9052fc90b9b08e28e9
+          python3 canonical_registry.py --upstream build/upstream --out build/corpus-index --check-summary evidence/canonical-index-summary.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: canonical-registry-index
+          path: build/corpus-index
