@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "upstreamRevision": "6df5be0b5d12bd36a0696a9052fc90b9b08e28e9",
+  "inputIdentity": {
+    "corpus/registry.json": {
+      "gitBlob": "3fbc26479d52d7c7b3663fbd0e03e0db1201c767",
+      "sha256": "456fa288de936243c79d9b50201b2e7313d37672cacbe7d64ed01268fdae1a60",
+      "bytes": 200437
+    },
+    "corpus/lock.json": {
+      "gitBlob": "c0d8b4bc66303d2523c00e46df217284683023a7",
+      "sha256": "9ca16fd44e3b87c50695b49b3a0e18f76449254142187e2ac4bda4d78c5b6801",
+      "bytes": 57076
+    },
+    "corpus/proposals/fiqh-acts/reference.json": {
+      "gitBlob": "995c4905e25d4ad8d8e223c11b21187ad4da737e",
+      "sha256": "c8464164bbba4a2133cecd6d3e969e8edf12e175b4b13f6379539087a9222f65",
+      "bytes": 93230
+    },
+    "corpus/records/openiti-ibnqudama-umda-shamela11315.jsonl": {
+      "gitBlob": "c16f4a705b5bc8ff2c70e846ca4453c0517cb84b",
+      "sha256": "8b797eafb616fc735be27486333f541d049463505653d1192a519acea65a12eb",
+      "bytes": 252633
+    },
+    "pipeline/usul_corpus/qa.py": {
+      "gitBlob": "b2488e10df6307c077392ebdda2243df8314ab1f",
+      "sha256": "1951cdfc2b0901a8c8bcf5e790fb558dc4955ab15982d6ccc24df495e07f40ff",
+      "bytes": 6744
+    },
+    "pipeline/usul_corpus/abwab.py": {
+      "gitBlob": "92f4fe3daa13b3fd0ad91cf461fa05213251ca58",
+      "sha256": "99c140f80b300456199b96a772ac77a1d2f8dc93c68ad39fb60d91c2cc90ac8e",
+      "bytes": 8045
+    }
+  },
+  "witnessLock": {
+    "workId": "ibn_qudama.umda",
+    "witnessId": "openiti-ibnqudama-umda-shamela11315",
+    "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+    "editionDescriptor": "Shamela 11315",
+    "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+    "sourceBytes": 277959,
+    "providerRevision": "f1e38210b32fd0d043949ff6471e869d658c3b16",
+    "providerGitBlob": "d2bc64e68c219cbeb6e84ce259a034016ddfefa4",
+    "rawBytesVerified": true,
+    "rightsLabel": "public_domain_text",
+    "redistributionAuthorization": "not-evaluated",
+    "historicalAuthenticationPerformed": false
+  },
+  "counts": {
+    "canonicalRecordDigestsReplayed": 207,
+    "rawBoundingIntervals": 207,
+    "candidateActions": 34,
+    "candidateLocusLinks": 44,
+    "distinctLinkedReceipts": 35,
+    "recordsWithoutPageSpan": 1,
+    "actualSourceRefs": 0
+  },
+  "blockers": [
+    "No independently authorized numeric source ID binding.",
+    "Raw bounding range is not a scholarly interpretation or proof of a proposition.",
+    "Methodological loci outside this one witness remain page-only."
+  ],
+  "releaseAuthorized": false,
+  "indexSha256": "78e4f9ff797c7d6fe364cef04c3ccbf61e34c3f1a21b6b96d9794ad90dd9c0e8"
+}

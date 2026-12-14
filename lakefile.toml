@@ -1,0 +1,11 @@
+name = "hanbaliTextualCorpus"
+version = "0.1.0"
+defaultTargets = ["CorpusBoundProof"]
+
+[[require]]
+name = "hanbaliFormalKernel"
+git = "https://github.com/larsbx/hanbali-formal-kernel.git"
+rev = "e3ab076964f3ce3f98ce5a7fe93c9cf5b276e09e"
+
+[[lean_lib]]
+name = "CorpusBoundProof"

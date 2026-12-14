@@ -1,0 +1,14 @@
+'Hanbali.andGuard_assoc' depends on axioms: [propext]
+'Hanbali.andGuard_satisfied_iff' depends on axioms: [propext]
+'Hanbali.incomplete_not_permitted' depends on axioms: [propext]
+'Hanbali.unclassified_not_permitted' depends on axioms: [propext]
+'Hanbali.worship_requires_explicit_authorization' depends on axioms: [propext]
+'Hanbali.permit_requires_certified_satisfied_domain' depends on axioms: [propext]
+'Hanbali.guard_blocker' depends on axioms: [propext]
+'Hanbali.resolve_retains_inputs' does not depend on any axioms
+'Hanbali.resolution_review_required' depends on axioms: [propext]
+'Hanbali.selected_exact' depends on axioms: [propext, Quot.sound]
+'Hanbali.disagreement_not_selected' depends on axioms: [propext, Quot.sound]
+'Hanbali.resolution_empty' does not depend on any axioms
+'Hanbali.resolveAt_mismatch' depends on axioms: [propext]
+'Hanbali.no_ruling_not_mubah' does not depend on any axioms

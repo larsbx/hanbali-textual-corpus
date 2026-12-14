@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "sharedKernelSeedRevision": "e3ab076964f3ce3f98ce5a7fe93c9cf5b276e09e",
+  "sharedKernelVerificationPRHead": "884cd7276b90964f984f0eac199542c90ca1f770",
+  "upstreamRevision": "6df5be0b5d12bd36a0696a9052fc90b9b08e28e9",
+  "leanVersion": "4.34.1",
+  "leanCommit": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "exactOriginalKernelFiles": [
+    {
+      "path": "HanbaliFormalKernel.lean",
+      "sha": "7ebf33e4136284d48ce83a89998a379a4503742d"
+    },
+    {
+      "path": "KernelChecks.lean",
+      "sha": "07169fef3df77e1a675255d83385a96b05695b43"
+    },
+    {
+      "path": "check_axioms.py",
+      "sha": "8d41173060082ee8633daecba570f5d2d0e21159"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha": "d54a67bfbd7e627770348f6f288552931b3692b5"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha": "ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5"
+    }
+  ],
+  "exactUpstreamImportClosureAndPackageFiles": [
+    {
+      "path": "Usul/Agency.lean",
+      "remoteBlob": "445f03ac80494362b6b1e46c6245848496efd86c",
+      "localBlob": "445f03ac80494362b6b1e46c6245848496efd86c",
+      "match": true
+    },
+    {
+      "path": "Usul/Hukm.lean",
+      "remoteBlob": "bcff70e5086783c82187218bae2d0881147ada4d",
+      "localBlob": "bcff70e5086783c82187218bae2d0881147ada4d",
+      "match": true
+    },
+    {
+      "path": "Usul/IDA.lean",
+      "remoteBlob": "e660d5c62dc4cda4241ea8625901ac0b86dad62d",
+      "localBlob": "e660d5c62dc4cda4241ea8625901ac0b86dad62d",
+      "match": true
+    },
+    {
+      "path": "Usul/Judgement.lean",
+      "remoteBlob": "2b9be203cac729e2c1adfe1cb07da039875337c8",
+      "localBlob": "2b9be203cac729e2c1adfe1cb07da039875337c8",
+      "match": true
+    },
+    {
+      "path": "Usul/Qawaid.lean",
+      "remoteBlob": "f403baf4ad3de1d3a9b83224a05e5a1e293c6537",
+      "localBlob": "f403baf4ad3de1d3a9b83224a05e5a1e293c6537",
+      "match": true
+    },
+    {
+      "path": "Usul/Signature.lean",
+      "remoteBlob": "20282128d10d6deef0f778f93dcfe9902ca5c00d",
+      "localBlob": "20282128d10d6deef0f778f93dcfe9902ca5c00d",
+      "match": true
+    },
+    {
+      "path": "Usul/Typing/IDAActRegistry.lean",
+      "remoteBlob": "977100fa04c84b56922424f88353b1251ae5b827",
+      "localBlob": "977100fa04c84b56922424f88353b1251ae5b827",
+      "match": true
+    },
+    {
+      "path": "Usul/Typing/IDAAdmission.lean",
+      "remoteBlob": "ce27efc23813c36de10d79de251c0ff0155b6eda",
+      "localBlob": "ce27efc23813c36de10d79de251c0ff0155b6eda",
+      "match": true
+    },
+    {
+      "path": "Usul/Typing/IDAContext.lean",
+      "remoteBlob": "c5ad0affaeab90c61fe8de8a1b7ec34d4bf2ed88",
+      "localBlob": "c5ad0affaeab90c61fe8de8a1b7ec34d4bf2ed88",
+      "match": true
+    },
+    {
+      "path": "Usul/Typing/IDADerivation.lean",
+      "remoteBlob": "dad9f0d0862f9b9951d1eb762780b73c4746c6e4",
+      "localBlob": "dad9f0d0862f9b9951d1eb762780b73c4746c6e4",
+      "match": true
+    },
+    {
+      "path": "Usul/Typing/IDAJudgment.lean",
+      "remoteBlob": "b81ae7bda96e82d1cc6ecc165a421062ed9ac9ab",
+      "localBlob": "b81ae7bda96e82d1cc6ecc165a421062ed9ac9ab",
+      "match": true
+    },
+    {
+      "path": "Usul/Typing/IDASemantics.lean",
+      "remoteBlob": "23d036687a4d9ac6c34d603a9c6ede2a1e3baa90",
+      "localBlob": "23d036687a4d9ac6c34d603a9c6ede2a1e3baa90",
+      "match": true
+    },
+    {
+      "path": "Usul/Typing/IDASubstitution.lean",
+      "remoteBlob": "3bac62ac5e6995cfc0d5848f24fe00a6baf76303",
+      "localBlob": "3bac62ac5e6995cfc0d5848f24fe00a6baf76303",
+      "match": true
+    },
+    {
+      "path": "lakefile.toml",
+      "remoteBlob": "2274c6eafcdd9d57954859855a23d3406167d4a6",
+      "localBlob": "2274c6eafcdd9d57954859855a23d3406167d4a6",
+      "match": true
+    },
+    {
+      "path": "lean-toolchain",
+      "remoteBlob": "ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5",
+      "localBlob": "ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5",
+      "match": true
+    }
+  ],
+  "additionalResearchReference": {
+    "path": "formal/lean/Usul/Typing/IDAOmissionSemantics.lean",
+    "gitBlob": "b71d02c445a3bce1cce8936bea06f615faf169b2",
+    "sha256": "9f40626bf77bd38e202d864c12681d3d4a0f1d4d0f0a9fa20c73fb6912b3ee7b",
+    "bytes": 9502,
+    "compiledInKernelClosure": false
+  },
+  "firstAttempt": {
+    "result": "environment-failure",
+    "reason": "workspace disk full; Lean could not create olean files",
+    "logSha256": "16db8210ae301c88db2612818b81988e7d2082b9a33a25469f5e91e0be72bf7c"
+  },
+  "retry": {
+    "result": "success",
+    "method": "fresh empty Lake build under temporary storage; original remote dependency replaced only in local test with path to identical independently checked 13-module closure",
+    "lakeJobs": 19,
+    "coldLogSha256": "e9bb046f6a8ef7bbea421121ae10baf295310667f97d1efb91eac3df84df97c7",
+    "strictReplayLogSha256": "bade06e1bf25273c74108284b4f03cffd742e6ad398ab0a431de2500ee78db33",
+    "localPathLakefileSha256": "864701812979ebba3c24f3eafb0a3b082246fdb631efe3192971b4f9259d4ba2",
+    "syntheticFixtures": 16,
+    "auditedEndpoints": {
+      "Hanbali.andGuard_assoc": [
+        "propext"
+      ],
+      "Hanbali.andGuard_satisfied_iff": [
+        "propext"
+      ],
+      "Hanbali.incomplete_not_permitted": [
+        "propext"
+      ],
+      "Hanbali.unclassified_not_permitted": [
+        "propext"
+      ],
+      "Hanbali.worship_requires_explicit_authorization": [
+        "propext"
+      ],
+      "Hanbali.permit_requires_certified_satisfied_domain": [
+        "propext"
+      ],
+      "Hanbali.guard_blocker": [
+        "propext"
+      ],
+      "Hanbali.resolve_retains_inputs": [],
+      "Hanbali.resolution_review_required": [
+        "propext"
+      ],
+      "Hanbali.selected_exact": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Hanbali.disagreement_not_selected": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Hanbali.resolution_empty": [],
+      "Hanbali.resolveAt_mismatch": [
+        "propext"
+      ],
+      "Hanbali.no_ruling_not_mubah": []
+    }
+  },
+  "hostedReplay": "pending",
+  "coverageCompletenessAndRealAuthority": "not established",
+  "releaseAuthorized": false
+}

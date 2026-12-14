@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "upstreamRevision": "6df5be0b5d12bd36a0696a9052fc90b9b08e28e9",
+  "sharedKernelRevision": "e3ab076964f3ce3f98ce5a7fe93c9cf5b276e09e",
+  "leanVersion": "4.34.1",
+  "leanCommit": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "method": "Exact witness retrieved and hashed; canonical segmenter/record replay; native strict replay against independently cold-built local pinned shared-kernel import closure. Local path substitution, not hosted Git dependency acceptance.",
+  "sourceIndexSha256": "78e4f9ff797c7d6fe364cef04c3ccbf61e34c3f1a21b6b96d9794ad90dd9c0e8",
+  "sourceBlob": "d2bc64e68c219cbeb6e84ce259a034016ddfefa4",
+  "sourceSha256": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+  "sourceBytes": 277959,
+  "leanModelSha256": "215bf9c589143bd5856ce5f4eb7d2d3a437bb01ca2f9ff26a0ee8cd8378931f9",
+  "generatedReplaySha256": "13c192c77a61b7e8eefda02bbec091f7fb8b408721c0ea51e10ef5484ddb8e73",
+  "rawReplayLogSha256": "9402ea18072ef468f73276ab302f914bb3d113d13919dc980ffd5f961de24cb0",
+  "linkedReceiptFileSha256": "db6f0bc382417fed2c14c9e20d59b068164a43063a1a5bc380dde0e90dab9a7b",
+  "pythonControls": {
+    "passed": 14,
+    "failed": 0
+  },
+  "nativeTheorems": {
+    "Hanbali.CorpusBound.project_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Hanbali.CorpusBound.project_binding_member": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Hanbali.CorpusBound.project_wellFormed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Hanbali.CorpusBound.project_exact_interval": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Hanbali.CorpusBound.no_numeric_binding": [
+      "propext"
+    ],
+    "Hanbali.CorpusBound.invalid_receipt_no_projection": [
+      "propext"
+    ],
+    "Hanbali.CorpusBound.invalid_bindings_no_projection": [
+      "propext"
+    ],
+    "Hanbali.CorpusBound.changed_anchor_no_projection": [
+      "propext"
+    ]
+  },
+  "nativeGuards": {
+    "actualData": 414,
+    "synthetic": 15
+  },
+  "rawWitnessCommitted": false,
+  "actualSourceRefs": 0,
+  "priorSourceJoinComparison": {
+    "revision": "bd4495f6d2c60e9ac6ef728980ca1ee46da0c9ea",
+    "indexSha256": "bbc515d1af4710cfab177dc47dfae8b5b1694e1965dc1852e3234200d7ef9c15",
+    "matchedLoci": 44,
+    "method": "local exact metadata comparison; prior hosted join not asserted"
+  },
+  "hostedReplay": "pending",
+  "historicalAuthenticationPerformed": false,
+  "releaseAuthorized": false
+}
