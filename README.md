@@ -4,6 +4,8 @@ A versioned corpus of **reviewable source witnesses**, not an automatically gene
 
 The initial implementation defines a passage-selection witness record and an exact source/passage SHA-256 preflight validator. The executable fixture is entirely synthetic; no sentence is represented as a primary Hanbali source.
 
+The [canonical registry-lock adapter](docs/canonical-registry.md) now checks the exact upstream metadata blobs, preserves all work/witness links, and exposes a provisional, byte- and registry-bound IDA source-reference projection. Its [pinned replay summary](evidence/canonical-index-summary.json) records identity and gaps without claiming historical authentication.
+
 ## Boundary
 
 - A passage selection references existing work and witness IDs, specific edition, edition locator, exact source hash, half-open byte offsets and passage hash. It projects into the existing IDA `SourceRef` aliased by the shared kernel, subject to independent registry binding.
