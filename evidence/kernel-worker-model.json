@@ -1,0 +1,11 @@
+{
+  "coordinatorRevision": "3fd68437ab4e3c06fb099c4644f90592c5c0ede4",
+  "workerRevisionDescriptor": "884cd7276b90964f984f0eac199542c90ca1f770",
+  "upstreamRevision": "6df5be0b5d12bd36a0696a9052fc90b9b08e28e9",
+  "kernelSeedRevision": "e3ab076964f3ce3f98ce5a7fe93c9cf5b276e09e",
+  "releaseAuthorized": false,
+  "jobId": "hanbali-formal-kernel:model",
+  "kernelSourceBlob": "7ebf33e4136284d48ce83a89998a379a4503742d",
+  "scope": "shared candidate consensus, typed conditional guards and scope equality in pinned kernel seed",
+  "remaining": "independent complete reviewed coverage certificate, source/priority authority and actual judgment admission; no proof these inputs are authentic"
+}

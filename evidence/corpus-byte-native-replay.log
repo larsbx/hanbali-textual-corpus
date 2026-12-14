@@ -1,0 +1,10 @@
+'Hanbali.CorpusBound.project_iff' depends on axioms: [propext, Quot.sound]
+'Hanbali.CorpusBound.project_binding_member' depends on axioms: [propext, Quot.sound]
+'Hanbali.CorpusBound.project_wellFormed' depends on axioms: [propext, Quot.sound]
+'Hanbali.CorpusBound.project_exact_interval' depends on axioms: [propext, Quot.sound]
+'Hanbali.CorpusBound.no_numeric_binding' depends on axioms: [propext]
+'Hanbali.CorpusBound.invalid_receipt_no_projection' depends on axioms: [propext]
+'Hanbali.CorpusBound.invalid_bindings_no_projection' depends on axioms: [propext]
+'Hanbali.CorpusBound.changed_anchor_no_projection' depends on axioms: [propext]
+"corpus-bound-synthetic: 15 exact binding, offset and ambiguity controls"
+"corpus-byte-native-replay: 207 valid byte receipts and 207 withheld unbound projections"

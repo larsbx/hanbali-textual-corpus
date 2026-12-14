@@ -1,0 +1,52 @@
+name: Corpus byte-bound proof
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  corpus-bound:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: larsbx/usul-al-fiqh-deontic-circuits
+          ref: 6df5be0b5d12bd36a0696a9052fc90b9b08e28e9
+          path: build/upstream
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Retrieve only exact locked witness in temporary storage and replay metadata
+        run: |
+          set -euo pipefail
+          test "$(git -C build/upstream rev-parse HEAD)" = 6df5be0b5d12bd36a0696a9052fc90b9b08e28e9
+          witness="$(mktemp "$RUNNER_TEMP/hanbali-umda-XXXXXX")"
+          trap 'rm -f "$witness"' EXIT
+          url='https://raw.githubusercontent.com/OpenITI/0625AH/f1e38210b32fd0d043949ff6471e869d658c3b16/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.CumdatFiqh/0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1'
+          curl --fail --location --silent --show-error --max-time 90 --max-filesize 277959 "$url" -o "$witness"
+          UPSTREAM_CHECKOUT=build/upstream LOCKED_WITNESS="$witness" python3 -m unittest discover -s proof_tests -v
+          python3 scripts/replay_locked_witness.py --upstream build/upstream --witness "$witness" --out build/corpus-byte-proof --check-summary evidence/corpus-byte-summary.json --check-linked evidence/linked-passage-receipts.json
+      - name: Install elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Cold shared-kernel build
+        run: |
+          lean --version
+          lake build
+      - name: Native corpus-bound and exact dependency replay
+        run: |
+          set -euo pipefail
+          python3 scripts/generate_corpus_proof.py --receipts build/corpus-byte-proof/corpus-byte-receipts.json --summary evidence/corpus-byte-summary.json --out build/corpus-byte-proof/HanbaliCorpusByteReplay.lean
+          lake env lean -DwarningAsError=true build/corpus-byte-proof/HanbaliCorpusByteReplay.lean | tee build/corpus-byte-proof/lean-replay.log
+          python3 scripts/audit_corpus_proof.py --check-pins build/corpus-byte-proof/lean-replay.log
+          cp lake-manifest.json build/corpus-byte-proof/lake-manifest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: corpus-byte-metadata-and-native-proof
+          path: build/corpus-byte-proof

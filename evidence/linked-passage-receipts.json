@@ -1,0 +1,1505 @@
+{
+  "schemaVersion": 1,
+  "sourceIndexSha256": "78e4f9ff797c7d6fe364cef04c3ccbf61e34c3f1a21b6b96d9794ad90dd9c0e8",
+  "witnessLock": {
+    "workId": "ibn_qudama.umda",
+    "witnessId": "openiti-ibnqudama-umda-shamela11315",
+    "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+    "editionDescriptor": "Shamela 11315",
+    "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+    "sourceBytes": 277959,
+    "providerRevision": "f1e38210b32fd0d043949ff6471e869d658c3b16",
+    "providerGitBlob": "d2bc64e68c219cbeb6e84ce259a034016ddfefa4",
+    "rawBytesVerified": true,
+    "rightsLabel": "public_domain_text",
+    "redistributionAuthorization": "not-evaluated",
+    "historicalAuthenticationPerformed": false
+  },
+  "candidateLinks": [
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "intention.form"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00004",
+      "rawPassageSha256": "960c475b7f1271fb8adfb818a1b3f9ab2c8803ec67329179215d6eb27cc0cb97",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "intention.form"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00045",
+      "rawPassageSha256": "c58c7883ec6acee1b41ae4d8d4a2bc1b58193fa8334ea907b4851e5426e71168",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "purification.wudu"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00004",
+      "rawPassageSha256": "960c475b7f1271fb8adfb818a1b3f9ab2c8803ec67329179215d6eb27cc0cb97",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "purification.ghusl"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00007",
+      "rawPassageSha256": "76cea14b2724b7de695116d04eaef0135b5581569ea7b353d3f7dfcb29667907",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "purification.tayammum"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00008",
+      "rawPassageSha256": "ed25cf54eb5b6211c1f5d5e9867279b00c77ce61bc0daf5ae5a412825aabce89",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "prayer.perform"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00015",
+      "rawPassageSha256": "705436b61580bbdc8cf2bcf5b211b644f52b470929f9ca2edc53c358d9a4193a",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "prayer.perform"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00016",
+      "rawPassageSha256": "6b62f3174e1e53fdfd64c72a730f9ab7eeb0826df4d333f61ab80164081ab650",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "prayer.adhan"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00012",
+      "rawPassageSha256": "e1ee012758b6d0c6fce5d7af8b0b6c2e2bd1edf34447953c352159522a672828",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "prayer.opening_takbir"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00015",
+      "rawPassageSha256": "705436b61580bbdc8cf2bcf5b211b644f52b470929f9ca2edc53c358d9a4193a",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "prayer.opening_takbir"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00016",
+      "rawPassageSha256": "6b62f3174e1e53fdfd64c72a730f9ab7eeb0826df4d333f61ab80164081ab650",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "prayer.recite_fatiha"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00015",
+      "rawPassageSha256": "705436b61580bbdc8cf2bcf5b211b644f52b470929f9ca2edc53c358d9a4193a",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "prayer.prostrate"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00015",
+      "rawPassageSha256": "705436b61580bbdc8cf2bcf5b211b644f52b470929f9ca2edc53c358d9a4193a",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "prayer.prostrate"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00016",
+      "rawPassageSha256": "6b62f3174e1e53fdfd64c72a730f9ab7eeb0826df4d333f61ab80164081ab650",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "fasting.observe"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00037",
+      "rawPassageSha256": "af7825f71f3eacfa9a05add4790d762deef44566082f464fb6c39456dd4160d1",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "fasting.observe"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00039",
+      "rawPassageSha256": "52c8dd91588ec3850311da4cb28560f55a6d0e101e4e103b94da1d3e15743a37",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "pilgrimage.enter_ihram"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00045",
+      "rawPassageSha256": "c58c7883ec6acee1b41ae4d8d4a2bc1b58193fa8334ea907b4851e5426e71168",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "pilgrimage.tawaf"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00048",
+      "rawPassageSha256": "f1f8547f3211191bd95fa6f170859a9095646a2f04d093f1c5bd515c83a43ad7",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "transfer.pay_zakat"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00034",
+      "rawPassageSha256": "794886101cd34314b25dd87b7a6f3c21c26d814785744293ab306f27650e69c3",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "transaction.sale"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00054",
+      "rawPassageSha256": "4e8a124012b7709701514a61be2bbc4144b72a25aca823d2cba28871325cdbf1",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "transaction.ijara"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00075",
+      "rawPassageSha256": "1ba6c26ddbd167a81f6e522ee3c9d789c5a0d913362f9d9c69b44e4cf4cb317a",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "transaction.qard"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00061",
+      "rawPassageSha256": "758e7d11a27e0fbc4522aaad870282121eecdebb57e087e79219d02f95eabe58",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "transaction.rahn"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00064",
+      "rawPassageSha256": "067d9ea030df99c7b64b9f09b50c0e8e29fefcec9dec2a4e38e7f25821e26194",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "transaction.deposit"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00074",
+      "rawPassageSha256": "3342377f24520a0ca8d653851ac8db5e0c99fbab35390c8e76cf273b7cdd4eea",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "disposition.gift"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00079",
+      "rawPassageSha256": "6bcc19bf022f09b514af6bb0cd45ecfdbe52a7b70f0a0f87430ee3151899bd35",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "disposition.waqf"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00078",
+      "rawPassageSha256": "9e121970eb78f29d48df3287b2fe891e30bd90666ee45b97277f2ee581a301ba",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "disposition.bequest"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00081",
+      "rawPassageSha256": "72f8ca323e1e3d9a349f256a790edf2fa585dadafcc2def601c941200e2612c1",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "property.take_possession"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00064",
+      "rawPassageSha256": "067d9ea030df99c7b64b9f09b50c0e8e29fefcec9dec2a4e38e7f25821e26194",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "agency.appoint"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00066",
+      "rawPassageSha256": "5e00c24f60063c2b16712f4cf28be305991d3720d172a7431e101421f83c1c83",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "agency.revoke"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00066",
+      "rawPassageSha256": "5e00c24f60063c2b16712f4cf28be305991d3720d172a7431e101421f83c1c83",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "family.marry"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00111",
+      "rawPassageSha256": "faf69d7034dd263465fb196999e620df1116069efe519a90e6a18f8c39bbfa5e",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "family.marry"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00112",
+      "rawPassageSha256": "400e18cba3c22b4d4765e3594340569bfff0613dcd106453e307c70f6bb0fcbf",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "family.divorce_declaration"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00135",
+      "rawPassageSha256": "012c61a4bc092482ea2af08e0ec40e074726701b8cf4dcdf30ccb4d41ed5753e",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "family.divorce_declaration"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00136",
+      "rawPassageSha256": "3204ea3d2d2f3d7dd01ec7bf422fb1963ce944b08592b0e3a963d36ae0980f17",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "commitment.oath"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00158",
+      "rawPassageSha256": "a9098fd7e171d6e546443b44fc263e5676d4dbb8fb609440b0187d4d4f801d36",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "commitment.vow"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00157",
+      "rawPassageSha256": "8097bbe1a158230b9fe5a6c1ab7fab0b9a8820efa7036c29a0dd1881ec355827",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "evidence.testify"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00200",
+      "rawPassageSha256": "41323540a35c687d3aec75c223a43d3fb2082d39a6c6def7acbd2862b6c28cf5",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "evidence.admit"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00205",
+      "rawPassageSha256": "8b1de840ac3119fefb6a2f018f78cb5f834303934ddc8af1f2eeebbac5bf514a",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "procedure.adjudicate"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00195",
+      "rawPassageSha256": "38f1a59de6edf3aae5bcffd6dd5f030254e4a005e8d751bfeeccb46d78327149",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "procedure.adjudicate"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00196",
+      "rawPassageSha256": "3794adb460daaa8d66fe8e6ddeaf1b0d873b2534890d1a1bd7c53fc06e77be50",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "property.damage"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00076",
+      "rawPassageSha256": "9cc6bae0e81609675bb6749992e689785c5dd2d79b1caafda5ef29e79d2597eb",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "property.damage"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00170",
+      "rawPassageSha256": "225b107c87c1073334a044ca8f316e1aa562d827d5dda13a93043b409daef2ec",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "care.provide_maintenance"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00149",
+      "rawPassageSha256": "5d6f525dad2531822c497871f6ac988745fec05dfe3fd86a39834a4a9e7c2235",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "food.slaughter"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00153",
+      "rawPassageSha256": "4bfb2dc0f057fdac2d627964f80d1d539f54039913b801b19aa5d46d57549891",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    },
+    {
+      "kindKey": {
+        "symbol": {
+          "space": "fiqh.act.candidate.v1",
+          "name": "food.slaughter"
+        },
+        "version": 1
+      },
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00154",
+      "rawPassageSha256": "754605ccaee5f95ff2021d00f0b80bdcc66f1469ba2d112fd175dc7ecf02bcc1",
+      "sourceRef": null,
+      "status": "candidate-metadata-and-byte-span-linked"
+    }
+  ],
+  "receipts": [
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00004",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p015#b00004",
+      "pageSpan": [
+        15,
+        16
+      ],
+      "recordLineSha256": "48cdaf4febf8c51f13eb9dbe1aec504b94f7a8efca4e2a83840d06dcd597cf05",
+      "normalizedRecordSha256": "8671fd1b82204d16a13ee239a6705ec383f9fa005c8857077960b84b9fdc2336",
+      "replayedNormalizedSha256": "8671fd1b82204d16a13ee239a6705ec383f9fa005c8857077960b84b9fdc2336",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 7363,
+      "passageEnd": 9562,
+      "rawPassageSha256": "960c475b7f1271fb8adfb818a1b3f9ab2c8803ec67329179215d6eb27cc0cb97",
+      "contributingCleanedLines": 19,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00007",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p017#b00007",
+      "pageSpan": [
+        17,
+        17
+      ],
+      "recordLineSha256": "c6f72917dd689fde902540cd0a33fe4bee5e7d9719c340abf12c5dc30a9088af",
+      "normalizedRecordSha256": "ddea47108b78b9fc6c43a07a8b7303a60274aa54352aeb2f23c95f2fa0f0feb5",
+      "replayedNormalizedSha256": "ddea47108b78b9fc6c43a07a8b7303a60274aa54352aeb2f23c95f2fa0f0feb5",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 11613,
+      "passageEnd": 12647,
+      "rawPassageSha256": "76cea14b2724b7de695116d04eaef0135b5581569ea7b353d3f7dfcb29667907",
+      "contributingCleanedLines": 10,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00008",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p017#b00008",
+      "pageSpan": [
+        17,
+        18
+      ],
+      "recordLineSha256": "3f8d0f5d58860fa57f5df9006830766f94006bbe606d5abb84e7aa9391c1e1ac",
+      "normalizedRecordSha256": "c6aeba95e933f9520a5e22e9176965d5a04234fe41fe7029e167039318f5bf33",
+      "replayedNormalizedSha256": "c6aeba95e933f9520a5e22e9176965d5a04234fe41fe7029e167039318f5bf33",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 12662,
+      "passageEnd": 14190,
+      "rawPassageSha256": "ed25cf54eb5b6211c1f5d5e9867279b00c77ce61bc0daf5ae5a412825aabce89",
+      "contributingCleanedLines": 14,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00012",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p021#b00012",
+      "pageSpan": [
+        21,
+        22
+      ],
+      "recordLineSha256": "9147cd64cd8b867b7c7645757955487ec735a00b15c10f6b7a94072143016e85",
+      "normalizedRecordSha256": "5122802b4e3a74b9b2dab3e42f067f150be81853aac5ef92f4bde948f573bcac",
+      "replayedNormalizedSha256": "5122802b4e3a74b9b2dab3e42f067f150be81853aac5ef92f4bde948f573bcac",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 17672,
+      "passageEnd": 18862,
+      "rawPassageSha256": "e1ee012758b6d0c6fce5d7af8b0b6c2e2bd1edf34447953c352159522a672828",
+      "contributingCleanedLines": 11,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00015",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p024#b00015",
+      "pageSpan": [
+        24,
+        25
+      ],
+      "recordLineSha256": "b87f8e3e3574b9190ecf613b608f4ac949b291b49a35bbc051515a0821c74d10",
+      "normalizedRecordSha256": "86460f3ad8c89f12fb02a3293062e27d385938b10dfd03e022384ea3527c7f74",
+      "replayedNormalizedSha256": "86460f3ad8c89f12fb02a3293062e27d385938b10dfd03e022384ea3527c7f74",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 24096,
+      "passageEnd": 28768,
+      "rawPassageSha256": "705436b61580bbdc8cf2bcf5b211b644f52b470929f9ca2edc53c358d9a4193a",
+      "contributingCleanedLines": 38,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00016",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p026#b00016",
+      "pageSpan": [
+        26,
+        26
+      ],
+      "recordLineSha256": "f4afd80d7477f0dc5ee79f1a04b7c1bc103d856e2817ca9adc869fbb166a2758",
+      "normalizedRecordSha256": "00c6fb2d636ea68a361cc78d797bffaf3df545dd2a104e7aae11f90da1c29d81",
+      "replayedNormalizedSha256": "00c6fb2d636ea68a361cc78d797bffaf3df545dd2a104e7aae11f90da1c29d81",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 28769,
+      "passageEnd": 29918,
+      "rawPassageSha256": "6b62f3174e1e53fdfd64c72a730f9ab7eeb0826df4d333f61ab80164081ab650",
+      "contributingCleanedLines": 10,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00034",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p039#b00034",
+      "pageSpan": [
+        39,
+        39
+      ],
+      "recordLineSha256": "c16fd0761637be6fd9358cb28d587878c303e54f4d9b6f983d2109b28024f315",
+      "normalizedRecordSha256": "1cac0cbd50072a603341bc0d9d5702451d6c77ee79af421c32b30288011412d5",
+      "replayedNormalizedSha256": "1cac0cbd50072a603341bc0d9d5702451d6c77ee79af421c32b30288011412d5",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 58664,
+      "passageEnd": 59386,
+      "rawPassageSha256": "794886101cd34314b25dd87b7a6f3c21c26d814785744293ab306f27650e69c3",
+      "contributingCleanedLines": 8,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00037",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p041#b00037",
+      "pageSpan": [
+        41,
+        41
+      ],
+      "recordLineSha256": "f92ab3925204086dc13f13ae3eeb7c4fdce2de18f9e87fce676b700bb7ca0719",
+      "normalizedRecordSha256": "0e197048d9db2d38beecea5ef9b83ac133fb58921801349122f058ac573dff2a",
+      "replayedNormalizedSha256": "0e197048d9db2d38beecea5ef9b83ac133fb58921801349122f058ac573dff2a",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 62455,
+      "passageEnd": 63402,
+      "rawPassageSha256": "af7825f71f3eacfa9a05add4790d762deef44566082f464fb6c39456dd4160d1",
+      "contributingCleanedLines": 13,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00039",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p042#b00039",
+      "pageSpan": [
+        42,
+        42
+      ],
+      "recordLineSha256": "e742d78960ea152455d5c2adb62184377d5193f1b56da56f9eebc92d34c2259f",
+      "normalizedRecordSha256": "8421804898c991b40d963b19494cc577f52b25e4894ccb9c4b0d2d54de10bad3",
+      "replayedNormalizedSha256": "8421804898c991b40d963b19494cc577f52b25e4894ccb9c4b0d2d54de10bad3",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 65188,
+      "passageEnd": 66065,
+      "rawPassageSha256": "52c8dd91588ec3850311da4cb28560f55a6d0e101e4e103b94da1d3e15743a37",
+      "contributingCleanedLines": 8,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00045",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p046#b00045",
+      "pageSpan": [
+        46,
+        46
+      ],
+      "recordLineSha256": "e8f9d4a505dc3cd2631892b971b530cc50ffaf764f657e9950ec90c710af61ae",
+      "normalizedRecordSha256": "96ae5a4edecbb11a4cff24aca942145b454a25f561c569cae53ecd1d15cfdcf7",
+      "replayedNormalizedSha256": "96ae5a4edecbb11a4cff24aca942145b454a25f561c569cae53ecd1d15cfdcf7",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 71928,
+      "passageEnd": 73487,
+      "rawPassageSha256": "c58c7883ec6acee1b41ae4d8d4a2bc1b58193fa8334ea907b4851e5426e71168",
+      "contributingCleanedLines": 15,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00048",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p048#b00048",
+      "pageSpan": [
+        48,
+        48
+      ],
+      "recordLineSha256": "3456a7b3ad0d251179227ba49a858cf05f59a6248f7babef8557d46ff1420568",
+      "normalizedRecordSha256": "4470aef96b25fe71310b9b483f39dcf0fa0d6715dbac44ec2c2096faeeaa8280",
+      "replayedNormalizedSha256": "4470aef96b25fe71310b9b483f39dcf0fa0d6715dbac44ec2c2096faeeaa8280",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 76809,
+      "passageEnd": 79013,
+      "rawPassageSha256": "f1f8547f3211191bd95fa6f170859a9095646a2f04d093f1c5bd515c83a43ad7",
+      "contributingCleanedLines": 18,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00054",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p053#b00054",
+      "pageSpan": [
+        53,
+        53
+      ],
+      "recordLineSha256": "efb21ba6667781b28f04d3991dc9e29c461300323cbb529b74e3b1b6fd2e7294",
+      "normalizedRecordSha256": "c6aabf31f675e8f1ab8133bb8d89f187f2832a31eb76415b376c47a3e5814a04",
+      "replayedNormalizedSha256": "c6aabf31f675e8f1ab8133bb8d89f187f2832a31eb76415b376c47a3e5814a04",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 89020,
+      "passageEnd": 90366,
+      "rawPassageSha256": "4e8a124012b7709701514a61be2bbc4144b72a25aca823d2cba28871325cdbf1",
+      "contributingCleanedLines": 15,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00061",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p056#b00061",
+      "pageSpan": [
+        56,
+        57
+      ],
+      "recordLineSha256": "494f3f92c669efbb88a7e428e8807340c321cd0251ef2f9b0eaeb678a3cc401d",
+      "normalizedRecordSha256": "91b594bae66dc02807bdb115f040a8b78f2b0831283e213305cc05b8d59d944c",
+      "replayedNormalizedSha256": "91b594bae66dc02807bdb115f040a8b78f2b0831283e213305cc05b8d59d944c",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 97482,
+      "passageEnd": 98354,
+      "rawPassageSha256": "758e7d11a27e0fbc4522aaad870282121eecdebb57e087e79219d02f95eabe58",
+      "contributingCleanedLines": 9,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00064",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p058#b00064",
+      "pageSpan": [
+        58,
+        58
+      ],
+      "recordLineSha256": "1495f03f67416cd76d6f973b383e86802fffb009dd15257779206f044396fc42",
+      "normalizedRecordSha256": "17eb108808d65fef2fda4a59d1add3b51a6e554baa703951b3e726ed8d3a303b",
+      "replayedNormalizedSha256": "17eb108808d65fef2fda4a59d1add3b51a6e554baa703951b3e726ed8d3a303b",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 101092,
+      "passageEnd": 102538,
+      "rawPassageSha256": "067d9ea030df99c7b64b9f09b50c0e8e29fefcec9dec2a4e38e7f25821e26194",
+      "contributingCleanedLines": 13,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00066",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p059#b00066",
+      "pageSpan": [
+        59,
+        59
+      ],
+      "recordLineSha256": "018bc8911d8cc54da4c395cd635f0a7f18be9b2adff2abf0194faaf3092d5f6f",
+      "normalizedRecordSha256": "e74940c643e4fa3c4c3bf217bd4c2864fb7a44072ed114b2418c5b742d025ae6",
+      "replayedNormalizedSha256": "e74940c643e4fa3c4c3bf217bd4c2864fb7a44072ed114b2418c5b742d025ae6",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 103360,
+      "passageEnd": 104499,
+      "rawPassageSha256": "5e00c24f60063c2b16712f4cf28be305991d3720d172a7431e101421f83c1c83",
+      "contributingCleanedLines": 12,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00074",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p063#b00074",
+      "pageSpan": [
+        63,
+        63
+      ],
+      "recordLineSha256": "e008eb3392b7f488c2fec3c5ed32e801b654b287f98f595a8dd7479268e80bf4",
+      "normalizedRecordSha256": "630aa0963fbd426752486908666f40b336ee46d8f95b980d18f21a7b5ab4e91b",
+      "replayedNormalizedSha256": "630aa0963fbd426752486908666f40b336ee46d8f95b980d18f21a7b5ab4e91b",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 112005,
+      "passageEnd": 112774,
+      "rawPassageSha256": "3342377f24520a0ca8d653851ac8db5e0c99fbab35390c8e76cf273b7cdd4eea",
+      "contributingCleanedLines": 8,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00075",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p065#b00075",
+      "pageSpan": [
+        65,
+        65
+      ],
+      "recordLineSha256": "6b52f030268112333c061dddfe027d2db9dc1c475881ab6b3fe950985999c1fa",
+      "normalizedRecordSha256": "dd010c5de05ee453fea309c53c272132fcad588017a134e04a0e28056510af4d",
+      "replayedNormalizedSha256": "dd010c5de05ee453fea309c53c272132fcad588017a134e04a0e28056510af4d",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 112789,
+      "passageEnd": 114548,
+      "rawPassageSha256": "1ba6c26ddbd167a81f6e522ee3c9d789c5a0d913362f9d9c69b44e4cf4cb317a",
+      "contributingCleanedLines": 18,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00076",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p065#b00076",
+      "pageSpan": [
+        65,
+        66
+      ],
+      "recordLineSha256": "4aedcbefa4548ae424f77379da59837b5073f3877f766b5b0086d2d472c71f2a",
+      "normalizedRecordSha256": "0bfc67db08b231f30f290dcc59860c01e7aed0b155014204a67bad025f0579cc",
+      "replayedNormalizedSha256": "0bfc67db08b231f30f290dcc59860c01e7aed0b155014204a67bad025f0579cc",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 114563,
+      "passageEnd": 116880,
+      "rawPassageSha256": "9cc6bae0e81609675bb6749992e689785c5dd2d79b1caafda5ef29e79d2597eb",
+      "contributingCleanedLines": 22,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00078",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p069#b00078",
+      "pageSpan": [
+        69,
+        69
+      ],
+      "recordLineSha256": "b0284fdeea754d08b7ed97a232cc32af2d6d91772b8153e477379b9cfd88a9c6",
+      "normalizedRecordSha256": "d8664320d422fc205c07365945547c5a9abffe4797191ec3029faa53bf7fd047",
+      "replayedNormalizedSha256": "d8664320d422fc205c07365945547c5a9abffe4797191ec3029faa53bf7fd047",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 119308,
+      "passageEnd": 121545,
+      "rawPassageSha256": "9e121970eb78f29d48df3287b2fe891e30bd90666ee45b97277f2ee581a301ba",
+      "contributingCleanedLines": 22,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00079",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p070#b00079",
+      "pageSpan": [
+        70,
+        70
+      ],
+      "recordLineSha256": "48fbd4817796a6908a417144b1ecfd46280ac974ce6120fddab019d04bbede58",
+      "normalizedRecordSha256": "47689833ebf4e10d6cdc0dbafe40df1356a04474bc67c30d230ce046f8b19a4c",
+      "replayedNormalizedSha256": "47689833ebf4e10d6cdc0dbafe40df1356a04474bc67c30d230ce046f8b19a4c",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 121546,
+      "passageEnd": 122421,
+      "rawPassageSha256": "6bcc19bf022f09b514af6bb0cd45ecfdbe52a7b70f0a0f87430ee3151899bd35",
+      "contributingCleanedLines": 9,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00081",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p073#b00081",
+      "pageSpan": [
+        73,
+        74
+      ],
+      "recordLineSha256": "958ef2f04465b4b2a5d10da9ce7594427695f5f890fdafa830f8d008efdeb3bd",
+      "normalizedRecordSha256": "2ce49b2fe5af20953821541aff6e0a662a1b7fcd35bc53228cee77740436d3fc",
+      "replayedNormalizedSha256": "2ce49b2fe5af20953821541aff6e0a662a1b7fcd35bc53228cee77740436d3fc",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 125563,
+      "passageEnd": 129514,
+      "rawPassageSha256": "72f8ca323e1e3d9a349f256a790edf2fa585dadafcc2def601c941200e2612c1",
+      "contributingCleanedLines": 39,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00111",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p089#b00111",
+      "pageSpan": [
+        89,
+        89
+      ],
+      "recordLineSha256": "3b3924e72a1615321ab326ed6313a35c23c87d7ae1d79d5fdcdfd2b626c8d9b4",
+      "normalizedRecordSha256": "2525974d72c12ce4c4c8f311c55556787be8964c609c14a7c9064e18ef72b515",
+      "replayedNormalizedSha256": "2525974d72c12ce4c4c8f311c55556787be8964c609c14a7c9064e18ef72b515",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 158405,
+      "passageEnd": 160505,
+      "rawPassageSha256": "faf69d7034dd263465fb196999e620df1116069efe519a90e6a18f8c39bbfa5e",
+      "contributingCleanedLines": 21,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00112",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p090#b00112",
+      "pageSpan": [
+        90,
+        90
+      ],
+      "recordLineSha256": "d0bdacf2bdc389749b4056893b23e209b066b5340d336171a6bdd6e24a918f78",
+      "normalizedRecordSha256": "ed1023489c66d7a1dd67428df89318f824d8ddb67081c05a2c5b0155af629257",
+      "replayedNormalizedSha256": "ed1023489c66d7a1dd67428df89318f824d8ddb67081c05a2c5b0155af629257",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 160506,
+      "passageEnd": 161283,
+      "rawPassageSha256": "400e18cba3c22b4d4765e3594340569bfff0613dcd106453e307c70f6bb0fcbf",
+      "contributingCleanedLines": 8,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00135",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p103#b00135",
+      "pageSpan": [
+        103,
+        103
+      ],
+      "recordLineSha256": "8f097246d518acf723a57ff6868af334c0919437b3abf95b78b9995d347b2579",
+      "normalizedRecordSha256": "cefcb4df9bd90bd464c8e938f1ad81033b5cef33c8a5322b5954b26bf70de1b8",
+      "replayedNormalizedSha256": "cefcb4df9bd90bd464c8e938f1ad81033b5cef33c8a5322b5954b26bf70de1b8",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 184711,
+      "passageEnd": 186693,
+      "rawPassageSha256": "012c61a4bc092482ea2af08e0ec40e074726701b8cf4dcdf30ccb4d41ed5753e",
+      "contributingCleanedLines": 21,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00136",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p103#b00136",
+      "pageSpan": [
+        103,
+        104
+      ],
+      "recordLineSha256": "d1daac29337cb0950ebd835ffc3c12c17d5d6c2b3b6c87b5df0ccb467c63009b",
+      "normalizedRecordSha256": "1785e915246237438fb68a337f3be16b881a321f84ede1b700a0584c02a5d0a9",
+      "replayedNormalizedSha256": "1785e915246237438fb68a337f3be16b881a321f84ede1b700a0584c02a5d0a9",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 186694,
+      "passageEnd": 187958,
+      "rawPassageSha256": "3204ea3d2d2f3d7dd01ec7bf422fb1963ce944b08592b0e3a963d36ae0980f17",
+      "contributingCleanedLines": 11,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00149",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p112#b00149",
+      "pageSpan": [
+        112,
+        113
+      ],
+      "recordLineSha256": "ae8146d3375d28902ec592631cdf6ca6cd74ce0ca05a90aaadafab3d5c1b94be",
+      "normalizedRecordSha256": "5b7559d1d6fa17ce43bef125ebec5f3bd95ca1676eea4755475c228758c6065f",
+      "replayedNormalizedSha256": "5b7559d1d6fa17ce43bef125ebec5f3bd95ca1676eea4755475c228758c6065f",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 203600,
+      "passageEnd": 204255,
+      "rawPassageSha256": "5d6f525dad2531822c497871f6ac988745fec05dfe3fd86a39834a4a9e7c2235",
+      "contributingCleanedLines": 7,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00153",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p116#b00153",
+      "pageSpan": [
+        116,
+        116
+      ],
+      "recordLineSha256": "c5367570c8b6c5020efaa55c4b0f7f47b8dc9ea72d4102a160c41d5a2ef32477",
+      "normalizedRecordSha256": "131a9b619bd269fd3cdec74d732c1233a2957bcdeda9a75bd7eea675c183ab86",
+      "replayedNormalizedSha256": "131a9b619bd269fd3cdec74d732c1233a2957bcdeda9a75bd7eea675c183ab86",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 206411,
+      "passageEnd": 208445,
+      "rawPassageSha256": "4bfb2dc0f057fdac2d627964f80d1d539f54039913b801b19aa5d46d57549891",
+      "contributingCleanedLines": 19,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00154",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p116#b00154",
+      "pageSpan": [
+        116,
+        117
+      ],
+      "recordLineSha256": "2962341557201bf03ac411abf37dcda4bc29ffd4cd27228ee90f50d739b69a58",
+      "normalizedRecordSha256": "e5a23b1d017f2ac8268207d893745be98a14d71a79ad64d17affae1e221568ea",
+      "replayedNormalizedSha256": "e5a23b1d017f2ac8268207d893745be98a14d71a79ad64d17affae1e221568ea",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 208446,
+      "passageEnd": 209841,
+      "rawPassageSha256": "754605ccaee5f95ff2021d00f0b80bdcc66f1469ba2d112fd175dc7ecf02bcc1",
+      "contributingCleanedLines": 14,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00157",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p120#b00157",
+      "pageSpan": [
+        120,
+        121
+      ],
+      "recordLineSha256": "fa938a9769642e03b8934812e85387c3ee3f9affe92b6c229e1dbb19450a0c8b",
+      "normalizedRecordSha256": "14ae8818a6fed39219ea3ce01c3b937286925917691013ac1098f35ecb32f727",
+      "replayedNormalizedSha256": "14ae8818a6fed39219ea3ce01c3b937286925917691013ac1098f35ecb32f727",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 212720,
+      "passageEnd": 214787,
+      "rawPassageSha256": "8097bbe1a158230b9fe5a6c1ab7fab0b9a8820efa7036c29a0dd1881ec355827",
+      "contributingCleanedLines": 21,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00158",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p123#b00158",
+      "pageSpan": [
+        123,
+        123
+      ],
+      "recordLineSha256": "8e2981086bf12182b1a9b67a80b2e9dbe4e6f4b2717274ad4e20dd78781f28d2",
+      "normalizedRecordSha256": "1c5974f5442b098eb9be2d83af1965a504bbfd954bcc2dbe5c4039dca84f1b65",
+      "replayedNormalizedSha256": "1c5974f5442b098eb9be2d83af1965a504bbfd954bcc2dbe5c4039dca84f1b65",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 214788,
+      "passageEnd": 216452,
+      "rawPassageSha256": "a9098fd7e171d6e546443b44fc263e5676d4dbb8fb609440b0187d4d4f801d36",
+      "contributingCleanedLines": 18,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00170",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p132#b00170",
+      "pageSpan": [
+        132,
+        132
+      ],
+      "recordLineSha256": "af2025dc16d7f36b9c0298cb35a13fb2d29da8501c189109e00334cd29156dbd",
+      "normalizedRecordSha256": "534db31385d0f162f69ab357acead2088bd74ea1483fdfe73d76139805014c9e",
+      "replayedNormalizedSha256": "534db31385d0f162f69ab357acead2088bd74ea1483fdfe73d76139805014c9e",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 231671,
+      "passageEnd": 232430,
+      "rawPassageSha256": "225b107c87c1073334a044ca8f316e1aa562d827d5dda13a93043b409daef2ec",
+      "contributingCleanedLines": 8,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00195",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p147#b00195",
+      "pageSpan": [
+        147,
+        147
+      ],
+      "recordLineSha256": "fb30451952678e8c6bf6129e659a2237c1c417ab7751bfa563a3ae81e2e0fb12",
+      "normalizedRecordSha256": "a3a9072e21f6ed5deba764aef849d1b74a37518180a3c76ca01959784ed6554f",
+      "replayedNormalizedSha256": "a3a9072e21f6ed5deba764aef849d1b74a37518180a3c76ca01959784ed6554f",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 259758,
+      "passageEnd": 260665,
+      "rawPassageSha256": "38f1a59de6edf3aae5bcffd6dd5f030254e4a005e8d751bfeeccb46d78327149",
+      "contributingCleanedLines": 10,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00196",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p147#b00196",
+      "pageSpan": [
+        147,
+        148
+      ],
+      "recordLineSha256": "6e900b478eb36defb938eabe1fa482b69074fdfbdf485e931d097759a2697b4e",
+      "normalizedRecordSha256": "4fdf584163be7221385b46a20b75bd7786c223275e002b1588c3f3f1f09b32da",
+      "replayedNormalizedSha256": "4fdf584163be7221385b46a20b75bd7786c223275e002b1588c3f3f1f09b32da",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 260680,
+      "passageEnd": 262982,
+      "rawPassageSha256": "3794adb460daaa8d66fe8e6ddeaf1b0d873b2534890d1a1bd7c53fc06e77be50",
+      "contributingCleanedLines": 21,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00200",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p151#b00200",
+      "pageSpan": [
+        151,
+        151
+      ],
+      "recordLineSha256": "7130c3801838a92189c403b71939decc8d39ea4f199fb182935d0270ef2cb9df",
+      "normalizedRecordSha256": "2d4ae3e23487ecfcae5901bae9b4ab259b7f4178e5fef57ed9817fe1575abaac",
+      "replayedNormalizedSha256": "2d4ae3e23487ecfcae5901bae9b4ab259b7f4178e5fef57ed9817fe1575abaac",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 268222,
+      "passageEnd": 270545,
+      "rawPassageSha256": "41323540a35c687d3aec75c223a43d3fb2082d39a6c6def7acbd2862b6c28cf5",
+      "contributingCleanedLines": 25,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    },
+    {
+      "workId": "ibn_qudama.umda",
+      "witnessId": "openiti-ibnqudama-umda-shamela11315",
+      "editionId": "registry-edition-v1:04180e6d4992ae3726cf32c7f1a02202809ca174ccad4a4bb091c4583ac58ebb",
+      "recordId": "ibn_qudama.umda.openiti_ibnqudama_umda_shamela11315.b00205",
+      "locator": "src:openiti-ibnqudama-umda-shamela11315/v01:p153#b00205",
+      "pageSpan": [
+        153,
+        153
+      ],
+      "recordLineSha256": "62ebd1f1f89cdeff3c3e1f53b0e2579c44a28f1561e6f6356739ac57768726de",
+      "normalizedRecordSha256": "fc4d1a1a240e1de89ec4d918fd500a0ce2e6a103cbe0b96caa668aded4ab5977",
+      "replayedNormalizedSha256": "fc4d1a1a240e1de89ec4d918fd500a0ce2e6a103cbe0b96caa668aded4ab5977",
+      "sourceHash": "46a47285cf2cf1796a675853df7c5d6d69de7084666064dba6b596cf4863cd84",
+      "sourceBytes": 277959,
+      "passageStart": 274832,
+      "passageEnd": 275323,
+      "rawPassageSha256": "8b1de840ac3119fefb6a2f018f78cb5f834303934ddc8af1f2eeebbac5bf514a",
+      "contributingCleanedLines": 5,
+      "rawSpanKind": "bounding-interval-of-contributing-lines",
+      "numericSourceId": null,
+      "sourceRef": null,
+      "sourceRefEligible": false,
+      "status": "byte-verified-provisional",
+      "historicalAuthenticationPerformed": false
+    }
+  ],
+  "releaseAuthorized": false
+}
